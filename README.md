@@ -25,17 +25,16 @@ Three laps through the mountain. Get the Revoker airborne, tuck the gear away an
 
 ## Install
 
-Every pilot and the player hosting the lobby need a licensed copy of Nuclear Option, build `11f64f2adfb3`, and [BepInEx 5.4.23.4 x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.4). Check `build-hash.txt` next to `NuclearOption.exe`. Install BepInEx once, start the game and close it. The GP map loader is included. No music mod, Ground Control mod or separate map loader is needed.
+Every pilot and the player hosting the lobby need a licensed copy of Nuclear Option, build `11f64f2adfb3`, and [BepInEx 5.4.23.4 x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.4). Check `build-hash.txt` next to `NuclearOption.exe`. Install BepInEx once, start the game and close it. The GP map loader is included. Ground Control mod or separate map loader are not needed.
 
-1. Close the game. Back up earlier GP plugins and mission folders outside the game and profile. Also set aside the old `NOCustomMaps\maps\tunnel-run-course-v017.nomap` if present. If upgrading from v0.24.1, move both old Tunnel GP v0.24 missions out of the Missions folder. Keep other mods and maps intact.
-2. **Choose one download** from the [release page](https://github.com/Lazy-mon/Nuclear-Option-Underground-GP/releases). For a manual install, get `Underground-GP-v0.25.0-NO-0.35.4-win64.zip`. For Workshop, get `Underground-GP-v0.25.0-Workshop-Support-win64.zip` and subscribe to the missions you want. Installing both mission copies can create duplicate menu entries.
-3. **Both ZIPs** — in Steam, select **Nuclear Option → Manage → Browse local files**. Extract the ZIP separately and copy all four folders from `Nuclear Option\BepInEx\plugins` to the game's `BepInEx\plugins`. Keep `GP22Map`, `TunnelGPWorld`, `TunnelGPRace` and `UndergroundGPAction` together, including all their data. The last plugin runs both multiplayer races.
-4. **Full ZIP only** — paste `%USERPROFILE%\AppData\LocalLow\Shockfront\NuclearOption\Missions` into File Explorer. Create the final `Missions` folder if needed. Copy the four complete mission folders from the matching path inside the ZIP. Each contains a mission JSON and `meta.json`.
-5. Launch Nuclear Option. Open **Singleplayer** for Solo or host a lobby for a multiplayer mission. All pilots need the same GP build. In a multiplayer race, check that each pilot sees the gate and standings.
+1. **Choose one download** from the [release page](https://github.com/Lazy-mon/Nuclear-Option-Underground-GP/releases). For a manual install, get `Underground-GP-v0.25.0-NO-0.35.4-win64.zip`. For Workshop, get `Underground-GP-v0.25.0-Workshop-Support-win64.zip` and subscribe to the missions you want. Installing both mission copies can create duplicate menu entries.
+2. **Both ZIPs** — in Steam, select **Nuclear Option → Manage → Browse local files**. Extract the ZIP separately and copy all four folders from `Nuclear Option\BepInEx\plugins` to the game's `BepInEx\plugins`. Keep `GP22Map`, `TunnelGPWorld`, `TunnelGPRace` and `UndergroundGPAction` together, including all their data. The last plugin runs both multiplayer races.
+3. **Full ZIP only** — paste `%USERPROFILE%\AppData\LocalLow\Shockfront\NuclearOption\Missions` into File Explorer. Create the final `Missions` folder if needed. Copy the four complete mission folders from the matching path inside the ZIP. Each contains a mission JSON and `meta.json`.
+4. Launch Nuclear Option. Open **Singleplayer** for Solo or host a lobby for a multiplayer mission. All pilots need the same GP build. In a multiplayer race, check that each pilot sees the gate and standings.
 
 ## Fly a lap
 
-In the three timed missions, start your engine and hold position until green. Your first START crossing opens lap one. Follow the next gate shown on your HUD. Fly through **14 checkpoints in order**, then cross START again. Repeat for three laps. A pause does not stop the Solo clock.
+In the three timed missions, your first START crossing opens lap one. Follow the next gate shown on your HUD. Fly through **14 checkpoints in order**, then cross START again. Repeat for three laps. A pause does not stop the Solo clock.
 
 `START → CP01–CP08 → MAZE1 → CP09 → MAZE2 → MAZE3 → CP10 → CP11 → START`
 
@@ -47,7 +46,6 @@ In the three timed missions, start your engine and hold position until green. Yo
 
 **Action.** Two sides of four pilots, individual times. You carry 150 cannon rounds, 2 IRM-S2 and 2 AGM-68. You can fire after your first CP01. Each game-credited kill of another racing pilot adds 10 s to your total, including a teammate. Self-losses, assists and duplicate notifications do not count. A shot already in flight can count until the heat ends. Best laps stay unadjusted. An 11:00 finish with two kills ranks behind a clean 11:15.
 
-In the MP races, the host saves local standings in `BepInEx\GPAction\Results\last-result.json` and a timestamped file. `elapsedMs` already includes `penaltyMs`. These files contain display names. They have no SteamID field or Discord connection. This package is for player-hosted lobbies.
 
 ## Verify your download
 
