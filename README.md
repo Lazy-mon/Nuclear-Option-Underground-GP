@@ -12,9 +12,19 @@ Three laps through the mountain. Get the Revoker airborne, tuck the gear away an
 
 [Download v0.25.0](https://github.com/Lazy-mon/Nuclear-Option-Underground-GP/releases/tag/v0.25.0) · [Install](#install) · [Race rules](#fly-a-lap) · [Ground Control RTS](https://discord.gg/F5DGy9ystd)
 
-**Most pilots** need the full GP package. **Workshop subscribers** need Workshop Support. Choose one of the two playable ZIPs under Assets. GitHub’s automatic source archives only contain the project page and checksums.
+## Choose your download
+
+**[Full GP Package](https://github.com/Lazy-mon/Nuclear-Option-Underground-GP/releases/download/v0.25.0/Underground-GP-v0.25.0-NO-0.35.4-win64.zip)** includes the map, four plugins and all four missions. Choose this for a manual install.
+
+**[Map & Plugins Only](https://github.com/Lazy-mon/Nuclear-Option-Underground-GP/releases/download/v0.25.0/Underground-GP-v0.25.0-Workshop-Support-win64.zip)** includes the same map and plugins without missions. Subscribe to the missions you want on Steam Workshop.
+
+[![Full GP Package downloads](https://img.shields.io/github/downloads/Lazy-mon/Nuclear-Option-Underground-GP/v0.25.0/Underground-GP-v0.25.0-NO-0.35.4-win64.zip?displayAssetName=false&label=Full%20GP%20Package%20downloads&color=0078AC&style=flat-square)](https://github.com/Lazy-mon/Nuclear-Option-Underground-GP/releases/tag/v0.25.0) [![Map & Plugins Only downloads](https://img.shields.io/github/downloads/Lazy-mon/Nuclear-Option-Underground-GP/v0.25.0/Underground-GP-v0.25.0-Workshop-Support-win64.zip?displayAssetName=false&label=Map%20%26%20Plugins%20Only%20downloads&color=CB3D22&style=flat-square)](https://github.com/Lazy-mon/Nuclear-Option-Underground-GP/releases/tag/v0.25.0)
+
+<sub>GitHub counts ZIP downloads, including repeat downloads. Counts refresh periodically.</sub>
 
 ## Choose a mission
+
+Steam Workshop · [Solo Speedrun](https://steamcommunity.com/sharedfiles/filedetails/?id=3863308049) · [Practice](https://steamcommunity.com/sharedfiles/filedetails/?id=3863308477) · [Grand Prix](https://steamcommunity.com/sharedfiles/filedetails/?id=3863308687) · [Action](https://steamcommunity.com/sharedfiles/filedetails/?id=3863308858)
 
 | Mission | How to fly |
 | --- | --- |
@@ -27,9 +37,9 @@ Three laps through the mountain. Get the Revoker airborne, tuck the gear away an
 
 Every pilot and the player hosting the lobby need a licensed copy of Nuclear Option, build `11f64f2adfb3`, and [BepInEx 5.4.23.4 x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.4). Check `build-hash.txt` next to `NuclearOption.exe`. Install BepInEx once, start the game and close it. The GP map loader is included. Ground Control mod or separate map loader are not needed.
 
-1. **Choose one download** from the [release page](https://github.com/Lazy-mon/Nuclear-Option-Underground-GP/releases). For a manual install, get `Underground-GP-v0.25.0-NO-0.35.4-win64.zip`. For Workshop, get `Underground-GP-v0.25.0-Workshop-Support-win64.zip` and subscribe to the missions you want. Installing both mission copies can create duplicate menu entries.
-2. **Both ZIPs** — in Steam, select **Nuclear Option → Manage → Browse local files**. Extract the ZIP separately and copy all four folders from `Nuclear Option\BepInEx\plugins` to the game's `BepInEx\plugins`. Keep `GP22Map`, `TunnelGPWorld`, `TunnelGPRace` and `UndergroundGPAction` together, including all their data. The last plugin runs both multiplayer races.
-3. **Full ZIP only** — paste `%USERPROFILE%\AppData\LocalLow\Shockfront\NuclearOption\Missions` into File Explorer. Create the final `Missions` folder if needed. Copy the four complete mission folders from the matching path inside the ZIP. Each contains a mission JSON and `meta.json`.
+1. **Pick one [download](#choose-your-download).** Use **Full GP Package** for manual missions or **Map & Plugins Only** for Steam Workshop missions. Skip GitHub’s source archives. Installing the same mission both ways can create duplicate menu entries.
+2. **Both manual ZIPs** — in Steam, select **Nuclear Option → Manage → Browse local files**. Extract the ZIP separately and copy all four folders from `Nuclear Option\BepInEx\plugins` to the game's `BepInEx\plugins`. Keep `GP22Map`, `TunnelGPWorld`, `TunnelGPRace` and `UndergroundGPAction` together, including all their data. The last plugin runs both multiplayer races.
+3. **Full GP Package only** — paste `%USERPROFILE%\AppData\LocalLow\Shockfront\NuclearOption\Missions` into File Explorer. Create the final `Missions` folder if needed. Copy the four complete mission folders from the matching path inside the ZIP. Each contains a mission JSON and `meta.json`.
 4. Launch Nuclear Option. Open **Singleplayer** for Solo or host a lobby for a multiplayer mission. All pilots need the same GP build. In a multiplayer race, check that each pilot sees the gate and standings.
 
 ## Fly a lap
@@ -46,10 +56,9 @@ In the three timed missions, your first START crossing opens lap one. Follow the
 
 **Action.** Two sides of four pilots, individual times. You carry 150 cannon rounds, 2 IRM-S2 and 2 AGM-68. You can fire after your first CP01. Each game-credited kill of another racing pilot adds 10 s to your total, including a teammate. Self-losses, assists and duplicate notifications do not count. A shot already in flight can count until the heat ends. Best laps stay unadjusted. An 11:00 finish with two kills ranks behind a clean 11:15.
 
-
 ## Verify your download
 
-Compare your ZIP with [SHA256SUMS.txt](SHA256SUMS.txt). The full package has [73 files](FILES.sha256). Workshop Support contains [65 files](SUPPORT.sha256). To check a ZIP in PowerShell, open its download folder and run the following command.
+Compare your ZIP with [SHA256SUMS.txt](SHA256SUMS.txt). [Full GP Package](FILES.sha256) has 73 files. [Map & Plugins Only](SUPPORT.sha256) has 65. To check a ZIP in PowerShell, open its download folder and run the following command.
 
 ~~~powershell
 Get-FileHash -Algorithm SHA256 -Path ".\Underground-GP-v0.25.0-*.zip"
@@ -57,7 +66,7 @@ Get-FileHash -Algorithm SHA256 -Path ".\Underground-GP-v0.25.0-*.zip"
 
 ## Help
 
-Missing map or menus? Check the game build, `GP22Map\Underground-GP.nomap`, the four plugin folders and `BepInEx\LogOutput.log`. Workshop missions require the matching support files. Check your download against `SHA256SUMS.txt` on the release page. Keep earlier GP versions separate.
+Missing map or menus? Check the game build, `GP22Map\Underground-GP.nomap`, the four plugin folders and `BepInEx\LogOutput.log`. Workshop missions require the map and all four plugins. Check your download against `SHA256SUMS.txt` on the release page. Keep earlier GP versions separate.
 
 To uninstall, close the game, unsubscribe from the GP missions if applicable, and move only the four listed plugins and any matching manual mission folders out of the installation. Restore earlier backups as needed.
 
